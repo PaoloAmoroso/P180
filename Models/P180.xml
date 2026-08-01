@@ -370,6 +370,7 @@
     <type>noshadow</type>
     <object-name>Windows</object-name>
     <object-name>WindowsP</object-name>
+    <object-name>WindowE</object-name>
     <object-name>propdiscG</object-name>
     <object-name>propblurG</object-name>
     <object-name>propdiscD</object-name>
@@ -377,12 +378,16 @@
   </animation>
 
   <!-- HDR SELECTION - Comment out what do you don't need -->
-  <!-- <effect>
+  <effect>
     <inherits-from>Effects/model-transparent</inherits-from>
-    <object-name>Windows</object-name>
+    <!-- <object-name>Windows</object-name>
     <object-name>WindowsP</object-name>
-    <object-name>WindowE</object-name>
-  </effect> -->
+    <object-name>WindowE</object-name> -->
+    <object-name>propdiscG</object-name>
+    <object-name>propblurG</object-name>
+    <object-name>propdiscD</object-name>
+    <object-name>propblurD</object-name>
+  </effect>
 
   <effect>
     <inherits-from>Aircraft/P180/Models/Effects/Interior/reflectglass</inherits-from>

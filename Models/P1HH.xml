@@ -18,7 +18,9 @@
     <object-name>fuselage</object-name>
     <object-name>Windows</object-name>
     <object-name>WindowsP</object-name>
-    <object-name>WindowsE</object-name>
+    <object-name>WindowsP_1</object-name>
+    <object-name>WindowE</object-name>
+    <object-name>WindowE_1</object-name>
     <object-name>Udoor1</object-name>
     <object-name>Ddoor1a</object-name>
     <object-name>Ddoor1b</object-name>
@@ -143,7 +145,9 @@
     <object-name>fuselage</object-name>
     <object-name>Windows</object-name>
     <object-name>WindowsP</object-name>
-    <object-name>WindowsE</object-name>
+    <object-name>WindowsP_1</object-name>
+    <object-name>WindowE</object-name>
+    <object-name>WindowE_1</object-name>
     <object-name>Udoor1</object-name>
     <object-name>Ddoor1a</object-name>
     <object-name>Ddoor1b</object-name>
@@ -272,6 +276,14 @@
     <object-name>propdiscD</object-name>
     <object-name>propblurD</object-name>
   </animation>
+
+  <effect>
+    <inherits-from>Effects/model-transparent</inherits-from>
+    <object-name>propdiscG</object-name>
+    <object-name>propblurG</object-name>
+    <object-name>propdiscD</object-name>
+    <object-name>propblurD</object-name>
+  </effect>
     
    <model>
     <path>Aircraft/P180/Models/Effects/trail/all-trails.xml</path>
@@ -1758,6 +1770,7 @@
     <object-name>Edoor_2a</object-name>
     <object-name>Edoor_2b</object-name>
     <object-name>WindowE</object-name>
+    <object-name>WindowE_1</object-name>
     <visible>true</visible>
     <action>
       <button>0</button>
@@ -1786,6 +1799,7 @@
     <object-name>Edoor_1</object-name>
     <object-name>Edoor_2a</object-name>
     <object-name>WindowE</object-name>
+    <object-name>WindowE_1</object-name>
     <property>sim/model/door-positions/emergency/position-norm</property>
     <interpolation>
       <entry>
@@ -1813,6 +1827,7 @@
     <object-name>Edoor_1</object-name>
     <object-name>Edoor_2a</object-name>
     <object-name>WindowE</object-name>
+    <object-name>WindowE_1</object-name>
     <property>sim/model/door-positions/emergency/position-norm</property>
     <interpolation>
       <entry>
@@ -1840,6 +1855,7 @@
     <object-name>Edoor_1</object-name>
     <object-name>Edoor_2a</object-name>
     <object-name>WindowE</object-name>
+    <object-name>WindowE_1</object-name>
     <property>sim/model/door-positions/emergency/position-norm</property>
     <interpolation>
       <entry>
