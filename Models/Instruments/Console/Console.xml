@@ -293,6 +293,13 @@
         <value>1</value>
       </binding>
     </action>
+    <hovered>
+      <binding>
+        <command>set-tooltip</command>
+        <tooltip-id>Console Switch</tooltip-id>
+        <label>Console Switch</label>
+      </binding>
+    </hovered>
   </animation>
 
   <animation>
@@ -323,6 +330,13 @@
         <property>instrumentation/radar/info</property>
       </binding>
     </action>
+    <hovered>
+      <binding>
+        <command>set-tooltip</command>
+        <tooltip-id>Radar Info</tooltip-id>
+        <label>Radar Info</label>
+      </binding>
+    </hovered>
   </animation>
 
   <animation>
@@ -364,6 +378,13 @@
         <value>0</value>
       </binding>
     </action>
+    <hovered>
+      <binding>
+        <command>set-tooltip</command>
+        <tooltip-id>Terrain Map</tooltip-id>
+        <label>Terrain Map</label>
+      </binding>
+    </hovered>
   </animation>
 
   <animation>
@@ -389,6 +410,13 @@
         <value>0</value>
       </binding>
     </action>
+    <hovered>
+      <binding>
+        <command>set-tooltip</command>
+        <tooltip-id>Ground Radar</tooltip-id>
+        <label>Ground Radar</label>
+      </binding>
+    </hovered>
   </animation>
 
   <animation>
@@ -416,6 +444,13 @@
         <wrap>true</wrap>
       </binding>
     </action>
+    <hovered>
+      <binding>
+        <command>set-tooltip</command>
+        <tooltip-id>Terrain Profile Radar</tooltip-id>
+        <label>Terrain Profile Radar</label>
+      </binding>
+    </hovered>
   </animation>
 
   <animation>
