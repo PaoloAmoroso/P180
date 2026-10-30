@@ -23,6 +23,8 @@
     <object-name>STABneedle</object-name>
     <object-name>oiltemp1</object-name>
     <object-name>oiltemp2</object-name>
+    <object-name>oilpsi1</object-name>
+    <object-name>oilpsi2</object-name>
     <object-name>gear0.annun</object-name>
     <object-name>gear1.annun</object-name>
     <object-name>gear2.annun</object-name>
@@ -127,6 +129,8 @@
     <object-name>STABneedle</object-name>
     <object-name>oiltemp1</object-name>
     <object-name>oiltemp2</object-name>
+    <object-name>oilpsi1</object-name>
+    <object-name>oilpsi2</object-name>
     <object-name>gear0.annun</object-name>
     <object-name>gear1.annun</object-name>
     <object-name>gear2.annun</object-name>
@@ -350,7 +354,8 @@
   <animation>
     <type>translate</type>
     <object-name>oilpsi1</object-name>
-    <property>engines/engine[0]/oilp-norm</property>
+    <!-- <property>engines/engine[0]/oilp-norm</property> -->
+    <property>engines/engine[0]/oil-pressure-psi</property>
     <interpolation>
       <entry><ind> 0 </ind><dep> 0.0000 </dep></entry>
       <entry><ind> 1 </ind><dep> 0.0190 </dep></entry>
@@ -361,7 +366,7 @@
       <z> 1 </z>
     </axis>
   </animation>
-
+<!--
   <animation>
     <type>textranslate</type>
     <object-name>oilpsi1</object-name>
@@ -376,11 +381,12 @@
       <z> 0 </z>
     </axis>
   </animation>
-
+-->
   <animation>
     <type>translate</type>
     <object-name>oilpsi2</object-name>
-    <property>engines/engine[1]/oilp-norm</property>
+    <!-- <property>engines/engine[1]/oilp-norm</property> -->
+    <property>engines/engine[1]/oil-pressure-psi</property>
     <interpolation>
       <entry><ind> 0 </ind><dep> 0.0000 </dep></entry>
       <entry><ind> 1 </ind><dep> 0.0190 </dep></entry>
@@ -391,7 +397,7 @@
       <z> 1 </z>
     </axis>
   </animation>
-
+<!--
   <animation>
     <type>textranslate</type>
     <object-name>oilpsi2</object-name>
@@ -406,12 +412,12 @@
       <z> 0 </z>
     </axis>
   </animation>
-
+-->
   <animation>
     <type>textranslate</type>
     <object-name>LH-N1</object-name>
     <!-- <property>engines/engine[0]/n1</property> -->
-    <property>/controls/engines/engine[0]/throttle</property>
+    <property>controls/engines/engine[0]/throttle</property>
     <interpolation>
       <entry><ind>   0 </ind><dep>  0.00000 </dep></entry>
       <entry><ind>  30 </ind><dep> -0.00622 </dep></entry>
@@ -431,8 +437,8 @@
   <animation>
     <type>textranslate</type>
     <object-name>RH-N1</object-name>
-    <!-- <property>engines/engine[0]/n1</property> -->
-    <property>/controls/engines/engine[0]/throttle</property>
+    <!-- <property>engines/engine[1]/n1</property> -->
+    <property>controls/engines/engine[1]/throttle</property>
     <interpolation>
       <entry><ind>   0 </ind><dep>  0.00000 </dep></entry>
       <entry><ind>  30 </ind><dep> -0.00622 </dep></entry>
@@ -536,7 +542,8 @@
   <animation>
     <type>textranslate</type>
     <object-name>LHn1-4</object-name>
-    <property>engines/engine/n1</property>
+    <!-- <property>engines/engine/n1</property> -->
+    <property>engines/engine[0]/rpm</property>
     <factor>0.001</factor>
     <step>100</step>
     <axis>
@@ -549,7 +556,8 @@
   <animation>
     <type>textranslate</type>
     <object-name>LHn1-3</object-name>
-    <property>engines/engine/n1</property>
+    <!-- <property>engines/engine/n1</property> -->
+    <property>engines/engine[0]/rpm</property>
     <factor>0.01</factor>
     <step>10</step>
     <axis>
@@ -562,7 +570,8 @@
   <animation>
     <type>textranslate</type>
     <object-name>LHn1-2</object-name>
-    <property>engines/engine/n1</property>
+    <!-- <property>engines/engine/n1</property> -->
+    <property>engines/engine[0]/rpm</property>
     <factor>0.1</factor>
     <step>1</step>
     <axis>
@@ -575,7 +584,8 @@
   <animation>
     <type>textranslate</type>
     <object-name>LHn1-1</object-name>
-    <property>engines/engine/n1</property>
+    <!-- <property>engines/engine/n1</property> -->
+    <property>engines/engine[0]/rpm</property>
     <factor>1.0</factor>
     <step>0.1</step>
     <axis>
@@ -588,7 +598,8 @@
   <animation>
     <type>textranslate</type>
     <object-name>RHn1-4</object-name>
-    <property>engines/engine[1]/n1</property>
+    <!-- <property>engines/engine[1]/n1</property> -->
+    <property>engines/engine[1]/rpm</property>
     <factor>0.001</factor>
     <step>100</step>
     <axis>
@@ -601,7 +612,8 @@
   <animation>
     <type>textranslate</type>
     <object-name>RHn1-3</object-name>
-    <property>engines/engine[1]/n1</property>
+    <!-- <property>engines/engine[1]/n1</property> -->
+    <property>engines/engine[1]/rpm</property>
     <factor>0.01</factor>
     <step>10</step>
     <axis>
@@ -614,7 +626,8 @@
   <animation>
     <type>textranslate</type>
     <object-name>RHn1-2</object-name>
-    <property>engines/engine[1]/n1</property>
+    <!-- <property>engines/engine[1]/n1</property> -->
+    <property>engines/engine[1]/rpm</property>
     <factor>0.1</factor>
     <step>1</step>
     <axis>
@@ -627,7 +640,8 @@
   <animation>
     <type>textranslate</type>
     <object-name>RHn1-1</object-name>
-    <property>engines/engine[1]/n1</property>
+    <!-- <property>engines/engine[1]/n1</property> -->
+    <property>engines/engine[1]/rpm</property>
     <factor>1.0</factor>
     <step>0.1</step>
     <axis>
@@ -972,7 +986,7 @@
   <animation>
     <type>textranslate</type>
     <object-name>Lpph4</object-name>
-    <property>engines/engine/fuel-flow_pph</property>
+    <property>engines/engine/fuel-flow-gph</property>
     <factor>0.0001</factor>
     <step>1000</step>
     <axis>
@@ -985,7 +999,7 @@
   <animation>
     <type>textranslate</type>
     <object-name>Lpph3</object-name>
-    <property>engines/engine/fuel-flow_pph</property>
+    <property>engines/engine/fuel-flow-gph</property>
     <factor>0.001</factor>
     <step>100</step>
     <axis>
@@ -998,7 +1012,7 @@
   <animation>
     <type>textranslate</type>
     <object-name>Lpph2</object-name>
-    <property>engines/engine/fuel-flow_pph</property>
+    <property>engines/engine/fuel-flow-gph</property>
     <factor>0.01</factor>
     <step>10</step>
     <axis>
@@ -1011,7 +1025,7 @@
   <animation>
     <type>textranslate</type>
     <object-name>Lpph1</object-name>
-    <property>engines/engine/fuel-flow_pph</property>
+    <property>engines/engine/fuel-flow-gph</property>
     <factor>0.1</factor>
     <step>1</step>
     <axis>
@@ -1025,7 +1039,7 @@
   <animation>
     <type>textranslate</type>
     <object-name>Rpph4</object-name>
-    <property>engines/engine[1]/fuel-flow_pph</property>
+    <property>engines/engine[1]/fuel-flow-gph</property>
     <factor>0.0001</factor>
     <step>1000</step>
     <axis>
@@ -1038,7 +1052,7 @@
   <animation>
     <type>textranslate</type>
     <object-name>Rpph3</object-name>
-    <property>engines/engine[1]/fuel-flow_pph</property>
+    <property>engines/engine[1]/fuel-flow-gph</property>
     <factor>0.001</factor>
     <step>100</step>
     <axis>
@@ -1051,7 +1065,7 @@
   <animation>
     <type>textranslate</type>
     <object-name>Rpph2</object-name>
-    <property>engines/engine[1]/fuel-flow_pph</property>
+    <property>engines/engine[1]/fuel-flow-gph</property>
     <factor>0.01</factor>
     <step>10</step>
     <axis>
@@ -1064,7 +1078,7 @@
   <animation>
     <type>textranslate</type>
     <object-name>Rpph1</object-name>
-    <property>engines/engine[1]/fuel-flow_pph</property>
+    <property>engines/engine[1]/fuel-flow-gph</property>
     <factor>0.1</factor>
     <step>1</step>
     <axis>
